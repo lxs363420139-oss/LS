@@ -1,0 +1,4 @@
+interface:
+  display_name: "視頻製作"
+  short_description: "依照影片需求執行視頻製作，保留拍攝規格、限制與可核對的結果"
+  default_prompt: "用 $video-production 完成這次的視頻製作，沿用已確認的素材及規格。"

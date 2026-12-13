@@ -1,0 +1,40 @@
+{
+  "variant": "A",
+  "checks": {
+    "forward_until_9s": null,
+    "one_take": null,
+    "stable_architecture": null,
+    "bridge_boat_finish": null,
+    "format_and_audio_ok": null
+  },
+  "scores": {
+    "movement": {
+      "percent": null,
+      "evidence": ""
+    },
+    "parallax": {
+      "percent": null,
+      "evidence": ""
+    },
+    "realism": {
+      "percent": null,
+      "evidence": ""
+    },
+    "continuity": {
+      "percent": null,
+      "evidence": ""
+    },
+    "physics": {
+      "percent": null,
+      "evidence": ""
+    },
+    "light": {
+      "percent": null,
+      "evidence": ""
+    },
+    "sound": {
+      "percent": null,
+      "evidence": ""
+    }
+  }
+}
