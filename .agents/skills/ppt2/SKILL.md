@@ -25,3 +25,8 @@ description: PPT2 商務簡報設計技能。適用於製造業匯報、技術�
 - references/visual-design.md：配色、矢量圖、圖表及版型。
 - references/storytelling.md：內容邏輯、案例及講稿。
 - references/qa.md：逐頁驗收及輸出。
+
+
+## 按編號借用示範版型
+
+使用者指定 RB 或 BW 編號時，先查閱 [示範索引](references/examples.md)，依編號選取單頁。僅借用版型與表達方式，將模擬資料、結論和講稿換成當次資料。未指定編號時，依需求選擇合適的版型，不限制自訂設計。
